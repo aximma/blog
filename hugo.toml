@@ -37,3 +37,6 @@ timeZone = 'Europe/London'
 
 [caches.images]
   dir = ':cacheDir/images'
+
+[params.brand]
+  icon = "images/insideoutside-512.png"
