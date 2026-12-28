@@ -5,9 +5,29 @@
   {{- $count := int .Site.Params.home.recentCount -}}
   <div class="axima-index">
     {{ if .Site.Params.home.intro }}
-      <header>
-        <h1>{{ .Site.Params.author.name }}</h1>
-        <p>{{ .Site.Params.author.bio }}</p>
+      <header class="io-intro">
+        {{ with resources.Get "images/insideoutside_icon2.png" }}
+          <img class="io-avatar" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" decoding="async">
+        {{ end }}
+        <div>
+          <h1>{{ .Site.Title }}</h1>
+          {{ with .Site.Params.author.bio }}<p>{{ . }}</p>{{ end }}
+          <div class="io-social" role="group" aria-label="Ссылки и подписка">
+            <a href="https://github.com/aximma" aria-label="GitHub @aximma" title="GitHub · @aximma">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M8.5 21.5v-2.4c-3.8 1.1-4.2-1.6-5-2.6-.4-.5-.8-.8-1.3-.9M15.5 21.5v-3.6c0-1.2-.4-2.1-1-2.7 3.4-.4 6.2-1.7 6.2-6a5.2 5.2 0 0 0-1.5-3.7c.3-1 .3-2.3-.2-3.5-1.3 0-2.9.8-4 1.6a13.4 13.4 0 0 0-6 0C7.9 2.8 6.3 2 5 2c-.5 1.2-.5 2.5-.2 3.5a5.2 5.2 0 0 0-1.5 3.7c0 4.3 2.8 5.6 6.2 6-.6.6-1 1.5-1 2.7v1.2"/>
+              </svg>
+            </a>
+            {{ with .Site.Home.OutputFormats.Get "rss" }}
+              <a href="{{ .RelPermalink }}" type="application/rss+xml" aria-label="Подписаться через RSS" title="Подписаться через RSS">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false">
+                  <circle cx="5.1" cy="18.9" r="1.65" fill="currentColor" stroke="none"/>
+                  <path d="M4 4a16 16 0 0 1 16 16M4 10.5a9.5 9.5 0 0 1 9.5 9.5"/>
+                </svg>
+              </a>
+            {{ end }}
+          </div>
+        </div>
       </header>
     {{ end }}
     {{ .Content }}

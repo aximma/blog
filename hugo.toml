@@ -1,6 +1,6 @@
 # GitHub Actions подставит адрес Pages при публикации.
 baseURL = 'http://localhost:1313/'
-title = 'Axima'
+title = 'Inside & Outside'
 theme = 'hugo-theme-icy'
 defaultContentLanguage = 'ru'
 mainSections = ['posts']
@@ -27,10 +27,10 @@ timeZone = 'Europe/London'
   weight = 20
 
 [params]
-  description = 'Личный блог о книгах, кино, технологиях и походах.'
+  description = 'Заметки о мире вокруг, мыслях внутри и всём, что происходит между ними.'
   [params.author]
     name = 'Axima'
-    bio = 'Пишу о том, что читаю, смотрю и замечаю по дороге.'
+    bio = 'Заметки о мире вокруг, мыслях внутри и всём, что происходит между ними.'
   [params.home]
     intro = true
     recentCount = 8

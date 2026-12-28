@@ -61,3 +61,73 @@
     row-gap: .9em;
   }
 }
+
+/* Homepage identity. Keep the original file square for the browser icon. */
+.axima-index .io-intro {
+  display: grid;
+  grid-template-columns: clamp(4.75rem, 9vw, 6.25rem) minmax(0, 1fr);
+  column-gap: clamp(1.25rem, 3vw, 2rem);
+  align-items: start;
+  text-align: start;
+  padding: 0;
+  margin: 0 0 clamp(2.5rem, 6vw, 4.5rem);
+}
+.axima-index .io-intro .io-avatar {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: .2rem 0 0;
+}
+.axima-index .io-intro h1 {
+  margin: 0 0 .45rem;
+  font-size: clamp(1.65rem, 3vw, 2.1rem);
+  letter-spacing: -.035em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.axima-index .io-intro p {
+  margin: 0;
+  line-height: 1.55;
+  color: color-mix(in srgb, currentColor 78%, transparent);
+}
+@media (max-width: 34rem) {
+  .axima-index .io-intro {
+    grid-template-columns: clamp(3rem, 15vw, 4rem) minmax(0, 1fr);
+    gap: .875rem;
+  }
+  .axima-index .io-intro h1 { font-size: clamp(1.22rem, 5.35vw, 1.55rem); }
+  .axima-index .io-intro p { font-size: .94rem; }
+}
+
+.axima-index .io-social {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  margin: .65rem 0 0 -.6rem;
+}
+.axima-index .io-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  background: none;
+  border-radius: 50%;
+  text-decoration: none;
+  color: inherit;
+  opacity: .72;
+}
+.axima-index .io-social a:is(:hover, :focus-visible) {
+  opacity: 1;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+.axima-index .io-social a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+.axima-index .io-social svg { display: block; width: 1.25rem; height: 1.25rem; }
