@@ -11,17 +11,40 @@ timeZone = 'Europe/London'
   locale = 'ru-RU'
   weight = 1
 
+[languages.ru.params]
+  languageShort = "🌐︎"
+
+[languages.en]
+  label = 'English'
+  locale = 'en-GB'
+  weight = 2
+  [languages.en.params]
+    languageShort = "🌐︎"
+    description = 'Notes on the world outside, the thoughts inside, and everything in between.'
+    [languages.en.params.author]
+      bio = 'Notes on the world outside, the thoughts inside, and everything in between.'
+
+[[languages.en.menus.main]]
+  name = 'Posts'
+  pageRef = '/posts'
+  weight = 10
+
+[[languages.en.menus.main]]
+  name = 'About'
+  pageRef = '/about'
+  weight = 20
+
 [markup.goldmark.parser]
   wrapStandAloneImageWithinParagraph = false
   [markup.goldmark.parser.attribute]
     block = true
 
-[[menus.main]]
+[[languages.ru.menus.main]]
   name = 'Заметки'
   pageRef = '/posts'
   weight = 10
 
-[[menus.main]]
+[[languages.ru.menus.main]]
   name = 'Обо мне'
   pageRef = '/about'
   weight = 20
