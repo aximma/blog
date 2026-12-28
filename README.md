@@ -1,48 +1,42 @@
-# Axima
+# [Inside & Outside](https://aximma.github.io/blog/)
 
-Личный блог на [Hugo](https://gohugo.io/) с темой [Icy](https://github.com/DejavuMoe/hugo-theme-icy).
+Notes on the world outside, the thoughts inside, and everything in between.
 
-## Публикация заметки
+## Theme and setup
 
-В VS Code скопируй файл `content/posts/hello.md` в той же папке. Имя файла попадёт в адрес статьи. Для итогов года подойдёт `year-2026.md`. Замени заголовок, дату и текст. Дату укажи на момент публикации или раньше. Если поставить будущую дату, в этот день нужно заново запустить сборку.
+Built with [Hugo](https://gohugo.io/) and [Icy](https://github.com/DejavuMoe/hugo-theme-icy), a theme by Dejavu Moe.
 
-```markdown
----
-title: "Итоги 2026 года"
-date: 2026-12-28
-draft: false
----
+### Run locally
 
-Здесь начинается текст.
+Install [Git](https://git-scm.com/) and [Hugo](https://gohugo.io/installation/) 0.158.0 or later.
+
+Clone the repository with its theme and start the development server.
+
+```bash
+git clone --recurse-submodules https://github.com/aximma/blog.git
+cd blog
+hugo server
 ```
 
-Только когда текст готов к публикации, выполни из корня проекта
+Open [localhost:1313](http://localhost:1313/) in your browser.
 
-```sh
-git add content/posts/year-2026.md
-git commit -m "Publish year in review"
-git push
+### Install Icy
+
+To use Icy in your own Hugo project, add it as a Git submodule.
+
+```bash
+git submodule add https://github.com/DejavuMoe/hugo-theme-icy.git themes/hugo-theme-icy
 ```
 
-При каждом push в main GitHub Actions собирает сайт и публикует его на GitHub Pages. Зелёная галочка в Actions → Publish Icy → deploy означает, что публикация прошла. Там же есть ссылка на сайт. Если первый запуск не удался из-за настроек Pages, выбери Settings → Pages → Source → GitHub Actions, затем Actions → Publish Icy → Run workflow → main.
+Add the following settings to your `hugo.toml` file.
 
-Если нужно убрать пробную запись, удали `content/posts/hello.md` и зафиксируй удаление в Git. Для статьи с фотографиями создай папку `content/posts/hike/`, помести туда `index.md` и `camp.jpg`. В тексте напиши `![Палатка у озера](camp.jpg)`.
+```toml
+theme = 'hugo-theme-icy'
 
-## Черновики и личные данные
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+  [markup.goldmark.parser.attribute]
+    block = true
+```
 
-Исходники и история публичного репозитория видны всем. Флаг `draft: true` скрывает материал только на сайте. Личные материалы храни вне проекта или в локальной папке `drafts/`, которую Git игнорирует. Перед коммитом проверь `git status`.
-
-## Что можно менять
-
-- Имя блога, подпись, краткое описание и меню находятся в `hugo.toml`.
-- Страница автора находится в `content/about.md`.
-- Подписи интерфейса находятся в `i18n/ru.toml`. Часть из них оставлена на английском.
-- Для нового клона используй `git clone --recurse-submodules` со ссылкой из Code. Если тема отсутствует, выполни `git submodule update --init --recursive`.
-- Локальный просмотр по желанию. С установленным Homebrew выполни `brew install hugo`, затем `hugo server -D`. Открой [localhost](http://localhost:1313/). Для Icy нужен Hugo от 0.158.0.
-- Инструкции автора [по оформлению заметок](https://icy.zsh.moe/docs/writing/) и [работе с фотографиями](https://icy.zsh.moe/docs/media/).
-
-## Список заметок
-
-На главной и в разделе «Заметки» дата стоит слева, заголовок со ссылкой справа. Дата берётся из поля `date` в Markdown. Например, `2026-11-20` выводится как `20 Nov 2026`. Количество последних записей на главной регулирует `recentCount` в `hugo.toml`, значение 0 показывает все записи.
-
-Разметка списка хранится в `layouts/_partials/axima-list.html`, стили в `assets/css/axima-list.css`. Шаблоны отдельных статей остаются в Icy. В меню выведены «Заметки» и «Обо мне».
+See the [official installation guide](https://icy.zsh.moe/docs/installation/) for more details.
