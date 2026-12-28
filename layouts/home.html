@@ -1,0 +1,22 @@
+{{ define "main" }}
+  {{- $posts := where .Site.RegularPages "Section" "posts" -}}
+  {{- $posts = where $posts "Params.hiddeninhomelist" "ne" true -}}
+  {{- $posts = $posts.ByDate.Reverse -}}
+  {{- $count := int .Site.Params.home.recentCount -}}
+  <div class="axima-index">
+    {{ if .Site.Params.home.intro }}
+      <header>
+        <h1>{{ .Site.Params.author.name }}</h1>
+        <p>{{ .Site.Params.author.bio }}</p>
+      </header>
+    {{ end }}
+    {{ .Content }}
+    <h2>Последние заметки</h2>
+    {{ if and (gt $count 0) (gt (len $posts) $count) }}
+      {{ partial "axima-list.html" (first $count $posts) }}
+      {{ with .Site.GetPage "/posts" }}<p><a href="{{ .RelPermalink }}">Все заметки</a></p>{{ end }}
+    {{ else }}
+      {{ partial "axima-list.html" $posts }}
+    {{ end }}
+  </div>
+{{ end }}

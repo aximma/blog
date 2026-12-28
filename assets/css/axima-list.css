@@ -1,0 +1,63 @@
+.axima-index {
+  max-inline-size: var(--measure, 44rem);
+  margin-inline: auto;
+  min-width: 0;
+  padding-block: 1rem;
+}
+.axima-index h1 { margin-block: 0 .65rem; line-height: 1.22; }
+.axima-index h2 { font-size: 1.18rem; margin-block: 2.25rem 1.1rem; }
+.axima-index header p { margin: 0; line-height: 1.6; }
+.axima-index .axima-list {
+  padding: 0;
+  margin: 1.25rem 0 1.75rem;
+  list-style: none;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 2.8ch;
+  row-gap: .56em;
+  font: normal 400 1rem/1.5 ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+  letter-spacing: normal;
+  text-align: left;
+}
+.axima-index .axima-list > li {
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: 11ch minmax(0, 1fr);
+  column-gap: inherit;
+  align-items: baseline;
+  font: inherit;
+}
+@supports (grid-template-columns: subgrid) {
+  .axima-index .axima-list > li { grid-template-columns: subgrid; }
+}
+.axima-index .axima-list time {
+  white-space: nowrap;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  color: inherit;
+  opacity: .74;
+}
+.axima-index .axima-list a {
+  color: inherit;
+  font: inherit;
+  min-width: 0;
+  justify-self: start;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .17em;
+  text-decoration-skip-ink: auto;
+  overflow-wrap: anywhere;
+}
+.axima-index .axima-list a:hover,
+.axima-index .axima-list a:focus-visible {
+  text-decoration-thickness: 2px;
+}
+@media (max-width: 34rem) {
+  .axima-index .axima-list {
+    font-size: .875rem;
+    column-gap: 1.35ch;
+    row-gap: .9em;
+  }
+}

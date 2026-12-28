@@ -1,0 +1,7 @@
+{{ if or .IsHome (and .IsSection (eq .Section "posts")) }}
+  {{ with resources.Get "css/axima-list.css" }}
+    {{ with . | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
+  {{ end }}
+{{ end }}

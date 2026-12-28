@@ -1,0 +1,9 @@
+{{- /* The Go time method keeps the English abbreviation with a Russian locale. */ -}}
+<ul class="axima-list" role="list">
+  {{- range . }}
+  <li>
+    <time lang="en" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  </li>
+  {{- end }}
+</ul>

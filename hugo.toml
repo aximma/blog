@@ -1,0 +1,39 @@
+# GitHub Actions подставит адрес Pages при публикации.
+baseURL = 'http://localhost:1313/'
+title = 'Axima'
+theme = 'hugo-theme-icy'
+defaultContentLanguage = 'ru'
+mainSections = ['posts']
+timeZone = 'Europe/London'
+
+[languages.ru]
+  label = 'Русский'
+  locale = 'ru-RU'
+  weight = 1
+
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+  [markup.goldmark.parser.attribute]
+    block = true
+
+[[menus.main]]
+  name = 'Заметки'
+  pageRef = '/posts'
+  weight = 10
+
+[[menus.main]]
+  name = 'Обо мне'
+  pageRef = '/about'
+  weight = 20
+
+[params]
+  description = 'Личный блог о книгах, кино, технологиях и походах.'
+  [params.author]
+    name = 'Axima'
+    bio = 'Пишу о том, что читаю, смотрю и замечаю по дороге.'
+  [params.home]
+    intro = true
+    recentCount = 8
+
+[caches.images]
+  dir = ':cacheDir/images'

@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <div class="axima-index">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    {{ partial "axima-list.html" .RegularPagesRecursive.ByDate.Reverse }}
+  </div>
+{{ end }}

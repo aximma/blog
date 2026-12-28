@@ -1,0 +1,60 @@
+name: Publish Icy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/London
+      HUGO_VERSION: '0.173.2'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Read GitHub Pages address
+        uses: actions/configure-pages@v6
+        id: pages
+      - name: Install Hugo
+        run: |
+          mkdir -p "$RUNNER_TEMP/hugo-bin"
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.tar.gz" \
+            -o "$RUNNER_TEMP/hugo.tar.gz"
+          tar -xzf "$RUNNER_TEMP/hugo.tar.gz" -C "$RUNNER_TEMP/hugo-bin" hugo
+          echo "$RUNNER_TEMP/hugo-bin" >> "$GITHUB_PATH"
+      - name: Build and check blog
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          hugo version
+          hugo --gc --minify --baseURL "${SITE_URL%/}/"
+          test -s public/index.html
+          grep -Eq "<ul[^>]*axima-list" public/index.html
+          grep -Eq "<ul[^>]*axima-list" public/posts/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
