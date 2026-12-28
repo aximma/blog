@@ -62,4 +62,4 @@ timeZone = 'Europe/London'
   dir = ':cacheDir/images'
 
 [params.brand]
-  icon = "images/insideoutside-512.png"
+  icon = "images/inside-outside-favicon.png"
