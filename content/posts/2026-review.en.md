@@ -31,7 +31,12 @@ One February morning we made it to Tbilisi, where we changed planes for our fina
 
 ## Flat hunting and settling in
 
-![Flat hunting in March](/images/2026-review/march2026.png "March 2026")
+{{< gallery columns="4" caption="January – February 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-1.jpeg" alt="Snowy mountain peaks under a blue sky" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-2.jpeg" alt="A path through deep snow between the trees" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-3.jpeg" alt="A heated outdoor pool surrounded by snow" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-4.png" alt="A snowy road through the forest" >}}
+{{< /gallery >}}
 
 March went something like this. Look for a flat. Get wildly excited about a viewing. Despair. Get wildly excited again.
 
@@ -45,7 +50,12 @@ Little by little, I put down roots and built us a cosy nest. We’re comfortable
 
 ## One day that lasted five months
 
-![April to August](/images/2026-review/apr-aug-2026.png "April – August 2026")
+{{< gallery columns="4" caption="January – February 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-1.jpeg" alt="Snowy mountain peaks under a blue sky" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-2.jpeg" alt="A path through deep snow between the trees" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-3.jpeg" alt="A heated outdoor pool surrounded by snow" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-4.png" alt="A snowy road through the forest" >}}
+{{< /gallery >}}
 
 Five months, April to August. That’s nearly 22 weeks. For me, they all blurred into a single day. I genuinely thought that absolutely nothing had happened in my life over those months. I barely had any photos on my phone to show for them.
 
@@ -104,7 +114,12 @@ We are currently awaiting signs of weight loss and hoping for the best.
 
 ## Family, home and one very crafty little dog
 
-![Martusha](/images/2026-review/martusha-2026.png "Martusha, 2026")
+{{< gallery columns="4" caption="January – February 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-1.jpeg" alt="Snowy mountain peaks under a blue sky" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-2.jpeg" alt="A path through deep snow between the trees" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-3.jpeg" alt="A heated outdoor pool surrounded by snow" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-4.png" alt="A snowy road through the forest" >}}
+{{< /gallery >}}
 
 In late August and early September I went to Antalya, where I got to meet a whole branch of the family I’d never met before. We had a lovely time and a good laugh.
 
@@ -114,7 +129,12 @@ Oh, how I miss you, my girl! She’s the best dog in the world. Clever, impeccab
 
 ## Looking for work, learning and teaching
 
-![The last three months of the year](/images/2026-review/oct+2026.png "October – December 2026")
+{{< gallery columns="4" caption="January – February 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-1.jpeg" alt="Snowy mountain peaks under a blue sky" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-2.jpeg" alt="A path through deep snow between the trees" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-3.jpeg" alt="A heated outdoor pool surrounded by snow" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-4.png" alt="A snowy road through the forest" >}}
+{{< /gallery >}}
 
 Then October arrived. And we were off.
 
@@ -124,7 +144,12 @@ I worked a lot, was ill a lot and, oddly enough, worked out a lot. How on earth 
 
 ## Discovery of the year
 
-![QA Sisters](/images/2026-review/qa-sis-2026.png "QA Sisters, 2026")
+{{< gallery columns="4" caption="January – February 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-1.jpeg" alt="Snowy mountain peaks under a blue sky" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-2.jpeg" alt="A path through deep snow between the trees" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-3.jpeg" alt="A heated outdoor pool surrounded by snow" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-4.png" alt="A snowy road through the forest" >}}
+{{< /gallery >}}
 
 I had two discoveries of the year, actually. QA Sisters and Women in Tech.
 
