@@ -15,7 +15,14 @@ draft: false
 
 ## Переезд и точка назначения Хитроу
 
-![Jan-Feb-2026](/images/2026-review/jan-feb-2026.png "Jan - Feb - 2026")
+<!-- ![Jan-Feb-2026](/images/2026-review/jan-feb-2026.png "Jan - Feb - 2026") -->
+
+{{< gallery caption="Jan - Feb - 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-1.jpeg" alt="Jan-Feb-2026-1" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-2.jpeg" alt="Jan-Feb-2026-2" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-3.jpeg" alt="Jan-Feb-2026-3" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-4.png" alt="Jan-Feb-2026-4" >}}
+{{< /gallery >}}
 
 Начало 2026 было домашним и уютным. Наблюдала как ребята катаются с горного склона, плавала в горячем бассейне на свежем воздухе. Где-то отдаленно на подкорке понимала, что привычная, размеренная, комфортная жизнь совсем скоро перевернется и сделает двойную петлю.
 
