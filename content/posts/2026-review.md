@@ -32,7 +32,14 @@ draft: false
 
 ## Поиск квартиры и адаптация 
 
-![March-2026](/images/2026-review/march2026.png "March 2026") 
+<!-- ![March-2026](/images/2026-review/march2026.png "March 2026") -->
+
+{{< gallery columns="4" caption="March 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-5.jpeg" alt="March-2026-1" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-6.jpeg" alt="March-2026-2" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-7.jpeg" alt="March-2026-3" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-8.jpeg" alt="March-2026-4" >}}
+{{< /gallery >}}
 
 Март прошел под эгидой пойска квартиры, восторга от просмотра, потом отчаяния, потом опять восторга. Казалось что я увидела все, квартира с холодильником в гараже. Квартира в три этажа, в подвале этой квартиры было помещение по ощущениям - пыточная, низенький потолок где нужно пригибаться, тусклый свет от лампы ильича и запах старого и мокрого.
 
