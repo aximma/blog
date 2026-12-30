@@ -138,7 +138,13 @@ draft: false
 
 ## Открытие года
 
-![QA-Sis-2026](/images/2026-review/qa-sis-2026.png "QA Sisters - 2026")
+<!-- ![QA-Sis-2026](/images/2026-review/qa-sis-2026.png "QA Sisters - 2026") -->
+
+{{< gallery columns="3" caption="QA Sisters">}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-32.jpeg" alt="QA-Sisters-1" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-33.jpeg" alt="QA-Sisters-2" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-34.jpeg" alt="QA-Sisters-3" >}}
+{{< /gallery >}}
 
 Для меня открытием года стало комьюнити QA Sisters и Woman in Tech. мне как-то очень спокойно стало что там одни женщины, не знаю почему - просто как-то спокойнее.
 
