@@ -49,7 +49,15 @@ draft: false
 
 ## Один день длиною в пять месяцев
 
-![Apr-Aug+2026](/images/2026-review/apr-aug-2026.png "April - August - 2026")
+<!-- ![Apr-Aug+2026](/images/2026-review/apr-aug-2026.png "April - August - 2026") -->
+
+{{< gallery columns="5" caption="April - August - 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-9.jpeg" alt="April-August-2026-1" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-10.jpeg" alt="April-August-2026-2" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-11.jpeg" alt="April-August-2026-3" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-13.jpeg.jpeg" alt="April-August-2026-4" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-14.jpeg" alt="April-August-2026-5" >}}
+{{< /gallery >}}
 
 Казалось бы, пять месяцев с апреля по август — почти 22 недели. Но для меня все эти недели слились в один день. Мне искренне казалось, что в эти месяцы в моей жизни ровным счётом ничего не происходило. Даже фотографий в телефоне было по минимуму. А потом я заглянула в свой календарь и обнаружила, что, оказывается, проделала титаническую работу.
 
