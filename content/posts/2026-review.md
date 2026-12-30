@@ -17,7 +17,7 @@ draft: false
 
 <!-- ![Jan-Feb-2026](/images/2026-review/jan-feb-2026.png "Jan - Feb - 2026") -->
 
-{{< gallery caption="Jan - Feb - 2026" >}}
+{{< gallery columns="4" caption="Jan - Feb - 2026" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-1.jpeg" alt="Jan-Feb-2026-1" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-2.jpeg" alt="Jan-Feb-2026-2" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-3.jpeg" alt="Jan-Feb-2026-3" >}}
