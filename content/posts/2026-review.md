@@ -152,6 +152,18 @@ draft: false
 
 Поймала себя на мысли, что мне как-то удивительно спокойно оттого, что там одни женщины. Даже не могу толком объяснить, почему. Просто как-то спокойно.
 
+Еще находка года [mushroomova_comics](https://www.instagram.com/mushroomova_comics) - это забавные комикры с лягушками и другими зверьками.
+
+{{< gallery columns="6" caption="QA Sisters">}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-35.png" alt="mushroomova-1" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-36.png" alt="mushroomova-2" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-37.png" alt="mushroomova-3" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-38.png" alt="mushroomova-4" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-39.png" alt="mushroomova-5" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-40.png" alt="mushroomova-6" >}}
+{{< /gallery >}}
+
+
 ## Книга года
 to be continued
 
