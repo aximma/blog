@@ -103,15 +103,32 @@ draft: false
 
 ## Про семью, дом и одну хитрющую собачулину 
 
-![Martusha2026](/images/2026-review/martusha-2026.png "Мартуша - 2026")
+<!-- ![Martusha2026](/images/2026-review/martusha-2026.png "Мартуша - 2026") -->
+
+{{< gallery columns="5" caption="Мартуша - 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-15.png" alt="Мартуша-2026-1" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-16.jpeg" alt="Мартуша-2026-2" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-17.jpeg" alt="Мартуша-2026-3" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-18.jpeg.jpeg.jpeg" alt="Мартуша-2026-4" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-19.JPG" alt="Мартуша-2026-5" >}}
+{{< /gallery >}}
 
 В конце августа - начале сентября была поездка в Анталью. Там познакомилась с частью семьи с которой раньше не была знакома. Было здорово, весело и забавно провели время. 
 
-Но больше всего мне запомнилась сентябрьская поездка в Став, к родителям. А там меня, конечно же, ждала моя Мартуша. Как же я по тебе скучаю, моя девочка! Она самая лучшая собака на свете! Умная, невероятно интеллигентная и при этом до невозможности хитрющая Скучаю по тебе, малышка! ❤️
+Но больше всего мне запомнилась сентябрьская поездка в Став, к родителям. А там меня, конечно же, ждала моя Мартуша. Как же я по тебе скучаю, моя девочка! Она самая лучшая собака на свете! Умная, невероятно интеллигентная и при этом до невозможности хитрющая. Скучаю по тебе, малышка! ❤️
 
 ## Работу ищу, сама учусь, других учу
 
-![Oct–Dec-2026](/images/2026-review/oct+2026.png "October – December - 2026")
+<!-- ![Oct–Dec-2026](/images/2026-review/oct+2026.png "October – December - 2026") -->
+
+{{< gallery columns="6" caption="October – December - 2026" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-25.jpeg" alt="October–December-2026-1" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-26.jpeg" alt="October–December-2026-2" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-27.jpeg" alt="October–December-2026-3" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-28.jpeg." alt="October–December-2026-4" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-29.jpeg" alt="October–December-2026-5" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-31.jpeg" alt="October–December-2026-6" >}}
+{{< /gallery >}}
 
 А потом наступил октябрь. И понеслось.
 
