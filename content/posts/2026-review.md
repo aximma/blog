@@ -55,7 +55,7 @@ draft: false
   {{< gallery-item src="images/2026-review/2026-12-3-image-9.jpeg" alt="April-August-2026-1" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-10.jpeg" alt="April-August-2026-2" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-11.jpeg" alt="April-August-2026-3" >}}
-  {{< gallery-item src="images/2026-review/2026-12-3-image-13.jpeg.jpeg" alt="April-August-2026-4" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-13.jpeg" alt="April-August-2026-4" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-14.jpeg" alt="April-August-2026-5" >}}
 {{< /gallery >}}
 
@@ -109,7 +109,7 @@ draft: false
   {{< gallery-item src="images/2026-review/2026-12-3-image-15.png" alt="Мартуша-2026-1" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-16.jpeg" alt="Мартуша-2026-2" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-17.jpeg" alt="Мартуша-2026-3" >}}
-  {{< gallery-item src="images/2026-review/2026-12-3-image-18.jpeg.jpeg.jpeg" alt="Мартуша-2026-4" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-18.jpeg" alt="Мартуша-2026-4" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-19.JPG" alt="Мартуша-2026-5" >}}
 {{< /gallery >}}
 
@@ -125,7 +125,7 @@ draft: false
   {{< gallery-item src="images/2026-review/2026-12-3-image-25.jpeg" alt="October–December-2026-1" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-26.jpeg" alt="October–December-2026-2" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-27.jpeg" alt="October–December-2026-3" >}}
-  {{< gallery-item src="images/2026-review/2026-12-3-image-28.jpeg." alt="October–December-2026-4" >}}
+  {{< gallery-item src="images/2026-review/2026-12-3-image-28.jpeg" alt="October–December-2026-4" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-29.jpeg" alt="October–December-2026-5" >}}
   {{< gallery-item src="images/2026-review/2026-12-3-image-31.jpeg" alt="October–December-2026-6" >}}
 {{< /gallery >}}
